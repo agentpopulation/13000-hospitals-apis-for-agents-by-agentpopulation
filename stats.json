@@ -1,0 +1,48 @@
+{
+ "repo": "13000-hospitals-apis-for-agents-by-agentpopulation",
+ "title": "Hospitals and clinics API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 13442,
+ "unique_urls": 13442,
+ "services": 2033,
+ "formats": {
+  "json": 12892,
+  "xml": 203,
+  "geojson": 141,
+  "csv": 206
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 8607,
+  "Government & Open Data": 3155,
+  "Health": 769,
+  "Transport & Mobility": 313,
+  "Statistics & Economy": 158,
+  "Environment": 116,
+  "Hydrology & Oceans": 94,
+  "Hazards": 84,
+  "Weather & Climate": 47,
+  "Energy": 40,
+  "Aviation": 25,
+  "Maritime": 21,
+  "Science": 9,
+  "Finance": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `hospital, hospitals, clinic, clinics`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Hospitals_and_clinics_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 13442
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
